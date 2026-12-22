@@ -26,11 +26,12 @@ The app is published by, and the data controller is, <strong>PHU SIGMA Jarosław
 <h2>1. Camera and face picture</h2>
 <p>The app needs the camera, because the camera shows your reflection. The magnifier uses the rear camera and the flash.
 The picture is shown on the screen and processed live in the phone’s memory. It is not recorded and not sent anywhere.</p>
-<p>Guides that follow your face, freezing the picture with a blink, and the light meter use Google ML Kit face detection,
+<p>Guides that follow your face and freezing the picture with a blink use Google ML Kit face detection,
 which runs entirely on the device. Its result is only the position of facial points at that moment. We do not build a face template from it, do not identify anyone and do not store anything.
 The ML Kit software itself may send general diagnostic data to Google (device model, system and app version, performance, errors), never the camera picture.
 Google’s terms: <a href="https://developers.google.com/ml-kit/terms">developers.google.com/ml-kit/terms</a>.</p>
-<p>Freezing by shaking reads the accelerometer. The readings are used only to detect the movement and are not stored.</p>
+<p>The light meter judges the brightness and color of the light from the camera’s exposure settings, on the phone.
+Freezing by shaking reads the accelerometer. The readings are used only to detect the movement and are not stored.</p>
 
 <h2>2. Photos and data on your device</h2>
 <p>Frozen frames and before/after photos go to a private gallery in the app’s own storage, which other apps cannot reach.

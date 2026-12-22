@@ -26,11 +26,12 @@ Wydawcą aplikacji i administratorem danych jest <strong>PHU SIGMA Jarosław Kuc
 <h2>1. Aparat i obraz twarzy</h2>
 <p>Aplikacja potrzebuje aparatu, bo to on pokazuje Twoje odbicie. Lupa korzysta z tylnego aparatu i lampy błyskowej.
 Obraz jest wyświetlany na ekranie i przetwarzany na bieżąco w pamięci telefonu. Nie jest nagrywany ani nigdzie wysyłany.</p>
-<p>Nakładki, które podążają za twarzą, mrugnięcie zamrażające obraz oraz wskaźnik światła korzystają z rozpoznawania twarzy Google ML Kit,
+<p>Nakładki, które podążają za twarzą, i zamrażanie obrazu mrugnięciem korzystają z rozpoznawania twarzy Google ML Kit,
 które działa w całości na urządzeniu. Wynik to tylko położenie punktów twarzy w danej chwili. Nie tworzymy z niego wzorca twarzy, nie rozpoznajemy osób i niczego nie zapisujemy.
 Samo oprogramowanie ML Kit może wysyłać do Google ogólne dane diagnostyczne (model urządzenia, wersja systemu i aplikacji, wydajność, błędy), bez obrazu z aparatu.
 Zasady Google: <a href="https://developers.google.com/ml-kit/terms?hl=pl">developers.google.com/ml-kit/terms</a>.</p>
-<p>Funkcja zamrażania potrząśnięciem odczytuje akcelerometr. Odczyty służą tylko do wykrycia ruchu i nie są zapisywane.</p>
+<p>Wskaźnik światła ocenia jasność i barwę światła na podstawie ustawień ekspozycji aparatu, w telefonie.
+Funkcja zamrażania potrząśnięciem odczytuje akcelerometr. Odczyty służą tylko do wykrycia ruchu i nie są zapisywane.</p>
 
 <h2>2. Zdjęcia i dane na Twoim urządzeniu</h2>
 <p>Zamrożone kadry i zdjęcia do porównania „przed i po” trafiają do prywatnej galerii w pamięci aplikacji. Innym aplikacjom są niedostępne.
